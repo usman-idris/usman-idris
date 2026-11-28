@@ -1,9 +1,14 @@
-- 👋 Hi, I’m @usman-idris
-- 👀 I’m interested in C#, Java, Backend Development, Web Programming, Database Design, Security development and Cyber Security
-- 💞️ I’m looking to collaborate on any interesting project
-- 📫 How to reach me ... kwaru91@gmail.com
+# Software Engineering and Cybersecurity
 
-<!---
-usman-idris/usman-idris is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I build web applications and work across software engineering and cybersecurity.
+
+## Focus areas
+
+- Backend and full-stack web development
+- Database-backed applications
+- Security-aware software development
+
+## Technologies across my projects
+
+C#, ASP.NET Core, Entity Framework Core, SQL Server, JavaScript, React, Python, and Java.
+
